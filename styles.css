@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1680px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 40px;
+    background: linear-gradient(90deg, #ff00cc, #00ffcc, #00ccff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.mockups {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* General Mockup */
+.mockup {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ScaleX - Left */
+.scalex {
+    background: #000;
+}
+
+.header {
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.nav {
+    display: flex;
+    gap: 28px;
+    font-size: 1rem;
+}
+
+.nav a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: white;
+}
+
+.get-start {
+    background: white;
+    color: black;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 9999px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.hero {
+    padding: 70px 40px 50px;
+    text-align: center;
+    background: linear-gradient(180deg, #111, #000);
+}
+
+.hero h2 {
+    font-size: 3.4rem;
+    line-height: 1.05;
+    margin-bottom: 30px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tab {
+    padding: 10px 26px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    background: #222;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tab.active {
+    background: #ff00aa;
+    color: white;
+    font-weight: 500;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 0 30px 40px;
+}
+
+.card {
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card-tag {
+    display: inline-block;
+    background: #ff00aa;
+    color: white;
+    font-size: 0.75rem;
+    padding: 3px 14px;
+    border-radius: 9999px;
+    margin-bottom: 10px;
+}
+
+/* Winter Collection - Middle */
+.winter {
+    background: #0a0a0a;
+}
+
+.winter-header {
+    padding: 25px 30px;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.winter-title {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.winter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 25px;
+    background: #0a0a0a;
+}
+
+.product {
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.03);
+}
+
+.product img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 14px 16px;
+}
+
+.product-name {
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.price {
+    color: #00ffaa;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Insect Store - Right */
+.insect {
+    background: #fff;
+    color: #111;
+}
+
+.insect-header {
+    padding: 18px 25px;
+    background: #111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.insect-header .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.search {
+    padding: 10px 20px;
+    border-radius: 9999px;
+    border: none;
+    width: 220px;
+    background: #222;
+    color: white;
+}
+
+.insect-main {
+    display: flex;
+    flex: 1;
+}
+
+.sidebar {
+    width: 240px;
+    padding: 35px 25px;
+    background: #f8f8f8;
+    border-right: 1px solid #eee;
+}
+
+.sidebar h3 {
+    margin-bottom: 22px;
+    font-size: 1.25rem;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.list {
+    list-style: none;
+}
+
+.list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+}
+
+.product-display {
+    flex: 1;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+}
+
+.beetle-card {
+    text-align: center;
+    max-width: 320px;
+}
+
+.beetle-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #c00;
+}
+
+.beetle {
+    width: 100%;
+    max-height: 340px;
+    object-fit: contain;
+    margin-bottom: 25px;
+    border: 12px solid #ddd;
+    border-radius: 12px;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #c00;
+    margin: 15px 0;
+}
+
+.add-btn {
+    background: #c00;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 9999px;
+    font-size: 1.05rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.add-btn:hover {
+    background: #a00;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .mockups {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .mockups {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero h2 {
+        font-size: 2.8rem;
+    }
+}
